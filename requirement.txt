@@ -1,0 +1,10 @@
+# course Link: https://agiliad.udemy.com/course/complete-generative-ai-course-with-langchain-and-huggingface/learn/lecture/57045445#overview
+## Notes: Run the Project:
+## 1. python weather.py
+## 2. python mathserver.py
+## 3. python client.py
+
+langchain-groq
+langchain-mcp-adapters
+mcp
+langgraph
